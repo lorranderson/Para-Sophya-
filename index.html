@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️ Para Sophya ❤️</title>
+
+<style>
+body{
+margin:0;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#ff4d88,#ff99cc);
+font-family:Arial;
+color:white;
+text-align:center;
+}
+
+h1{
+font-size:42px;
+text-shadow:2px 2px 10px black;
+}
+
+p{
+font-size:22px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+}
+
+.heart{
+position:absolute;
+font-size:30px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh);}
+100%{transform:translateY(110vh);}
+}
+</style>
+
+</head>
+<body>
+
+<div>
+<h1>❤️ Sophya ❤️</h1>
+
+<p>
+Você é o amor da minha vida.<br>
+Eu escolheria você em todas as vidas.
+</p>
+
+<button onclick="surpresa()">
+Clique aqui 💖
+</button>
+
+</div>
+
+<script>
+
+function surpresa(){
+
+alert("EU TE AMO INFINITAMENTE ❤️");
+
+for(let i=0;i<200;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="💖";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.top="-50px";
+
+h.style.fontSize=(20+Math.random()*30)+"px";
+
+h.style.animationDuration=(2+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
